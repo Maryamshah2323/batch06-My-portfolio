@@ -1,0 +1,76 @@
+body {
+    background-color: #d3d3d3;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    margin-top: 150px;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+
+.box1 {
+    background-color: #0000ff;
+}
+
+.box1::after {
+    content: "Square";
+    color: white;
+    font-size: 20px;
+}
+
+.box1:hover {
+    background-color:#ff0000;
+    transform: rotate(45deg);
+}
+
+.box1:hover::after {
+    content: "Diamond";
+}
+
+
+.box2 {
+    width: 150px;
+    height: 80px;
+    background-color: #d87093;
+    border-radius: 50%;
+     animation: rotateBox 1s infinite;
+}
+
+.box2::after {
+    content: "OFF";
+    color: white;
+    font-size: 20px;
+}
+
+.box2:hover {
+    background-color: green;
+   
+}
+
+.box2:hover::after {
+    content: "ON";
+}
+
+
+
+@keyframes rotateBox {
+    from {
+        transform: rotate(0deg) ;
+    }
+
+    to {
+        transform: rotate(720deg) ;
+    }
+}
