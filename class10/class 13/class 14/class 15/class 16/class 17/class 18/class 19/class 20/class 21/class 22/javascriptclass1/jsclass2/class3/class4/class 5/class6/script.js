@@ -39,5 +39,6 @@ function submitForm(){
     console.log("User Name", userName)
     console.log("Age", age)
     console.log("Email", email)
+    result.innerhtml
     
 }
