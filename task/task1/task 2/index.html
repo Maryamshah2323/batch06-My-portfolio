@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dreamy Calculator</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffd6e8, #d9c2ff);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        .calculator {
+            background: white;
+            width: 300px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 10px 25px #b68acb;
+        }
+
+        h1 {
+            color: #bd5799;
+        }
+
+        p {
+            color: #a67aaf;
+        }
+
+        #display {
+            width: 90%;
+            height: 55px;
+            border: 2px solid #e6b5df;
+            border-radius: 12px;
+            margin-bottom: 15px;
+            font-size: 25px;
+            text-align: right;
+            padding: 5px;
+            background: #fff0fa;
+        }
+
+        button {
+            width: 58px;
+            height: 55px;
+            margin: 4px;
+            border: none;
+            border-radius: 15px;
+            background: #f4d5ed;
+            color: #914c88;
+            font-size: 21px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #e7a9d5;
+            color: white;
+        }
+
+        .operator {
+            background: #d6b5f0;
+            color: white;
+        }
+
+        .clear {
+            background: #ff85b5;
+            color: white;
+            width: 125px;
+        }
+
+        .equal {
+            background: #b77bd5;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="calculator">
+
+        <h1>Dreamy Calculator ♡</h1>
+        <p>Make Calculation Beautiful!</p>
+
+        <input type="text" id="display" readonly>
+        <br>
+
+        <button class="clear" onclick="clearDisplay()">AC</button>
+        <button onclick="deleteLast()">DEL</button>
+        <button class="operator" onclick="press('/')">÷</button>
+        <br>
+
+        <button onclick="press('7')">7</button>
+        <button onclick="press('8')">8</button>
+        <button onclick="press('9')">9</button>
+        <button class="operator" onclick="press('*')">×</button>
+        <br>
+
+        <button onclick="press('4')">4</button>
+        <button onclick="press('5')">5</button>
+        <button onclick="press('6')">6</button>
+        <button class="operator" onclick="press('-')">−</button>
+        <br>
+
+        <button onclick="press('1')">1</button>
+        <button onclick="press('2')">2</button>
+        <button onclick="press('3')">3</button>
+        <button class="operator" onclick="press('+')">+</button>
+        <br>
+
+        <button onclick="press('0')">0</button>
+        <button onclick="press('.')">.</button>
+        <button class="equal" onclick="calculate()">=</button>
+
+        <p>Made with Love ♡</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
