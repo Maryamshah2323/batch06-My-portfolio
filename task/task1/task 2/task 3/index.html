@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GradeBloom</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #ffe0ed, #e8dcff);
+            font-family: Arial;
+            padding: 30px;
+        }
+
+        .container {
+            background: white;
+            max-width: 600px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px #d5b5e5;
+        }
+
+        h1 {
+            text-align: center;
+            color: #c05291;
+        }
+
+        h2 {
+            color: #a04d91;
+        }
+
+        p {
+            text-align: center;
+            color: #a47cae;
+        }
+
+        input {
+            width: 55%;
+            padding: 14px;
+            border: 2px solid #e8c4e5;
+            border-radius: 12px;
+            font-size: 16px;
+        }
+
+        button {
+            padding: 14px;
+            background: #d17bb9;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #b65b9b;
+        }
+
+        #gradesList {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .grade-item {
+            background: #f3d9f0;
+            color: #914b88;
+            padding: 12px 18px;
+            border-radius: 15px;
+        }
+
+        .summary {
+            background: #f8edff;
+            padding: 20px;
+            border-radius: 20px;
+            margin-top: 25px;
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin: 18px 0;
+            color: #79527f;
+        }
+
+        .row b {
+            color: #bd5799;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>GradeBloom ✿</h1>
+        <p>Track Your Grades Beautifully!</p>
+
+        <h2>Enter Your Grade</h2>
+
+        <input type="number" id="gradeInput"
+        placeholder="Enter grade (0-5)" step="0.1">
+
+        <button id="addBtn">Add Grade +</button>
+
+        <h2>My Grades ♡</h2>
+
+        <div id="gradesList"></div>
+
+        <div class="summary">
+
+            <h2>My Summary ✨</h2>
+
+            <div class="row">
+                <span>Total Grades:</span>
+                <b id="count">0</b>
+            </div>
+
+            <div class="row">
+                <span>Sum of Grades:</span>
+                <b id="sum">0.0</b>
+            </div>
+
+            <div class="row">
+                <span>Average Grade:</span>
+                <b id="average">0.00</b>
+            </div>
+
+        </div>
+
+        <p>Made with Love ♡</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
